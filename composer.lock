@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d3067249cd6c63c076ae9459c2967161",
+    "content-hash": "b7889203701582663d02cceea9a69a0b",
     "packages": [
         {
             "name": "ernilambar/optioner",
