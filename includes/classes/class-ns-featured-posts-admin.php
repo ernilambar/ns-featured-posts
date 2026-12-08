@@ -487,7 +487,7 @@ class NS_Featured_Posts_Admin {
 	/**
 	 * Check whether the current user can toggle the featured status of a post.
 	 *
-	 * @since 4.0.1
+	 * @since 4.1.0
 	 *
 	 * @param  int $post_id Post ID.
 	 * @return bool True if allowed.
@@ -522,7 +522,7 @@ class NS_Featured_Posts_Admin {
 	/**
 	 * Check whether the current user can toggle featured status for a post type.
 	 *
-	 * @since 4.0.1
+	 * @since 4.1.0
 	 *
 	 * @param  string $post_type Post type.
 	 * @return bool True if allowed.

@@ -5,7 +5,7 @@ Donate link: https://www.nilambar.net/2014/07/ns-featured-posts-wordpress-plugin
 Tags: post, custom, meta, featured, featured-post
 Requires at least: 6.0
 Tested up to: 7.1
-Stable tag: 4.0.1
+Stable tag: 4.1.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -62,8 +62,11 @@ Yes. It supports custom post types also. From the Settings page( Settings -> NS 
 
 == Changelog ==
 
-= 4.0.1 - 03 Sep 2026 =
-* Fix: Add post validation in the AJAX handler
+= 4.1.0 - 08 Dec 2026 =
+* Change: Featuring a post now requires the capability to edit others' posts; Authors and Contributors can no longer feature posts
+* Fix: Add permission and post validation in the AJAX handler
+* Fix: Show the featured toggle to Editors and site admins on multisite
+* Fix: Trashed posts no longer count toward the featured limit
 
 = 4.0.0 - 02 Sep 2026 =
 * Requirement: PHP 7.4

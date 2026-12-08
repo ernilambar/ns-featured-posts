@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: NS Featured Posts 4.0.1\n"
+"Project-Id-Version: NS Featured Posts 4.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ns-featured-posts\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -88,48 +88,48 @@ msgstr ""
 msgid "Page"
 msgstr ""
 
-#: includes/classes/class-ns-featured-posts-admin.php:314
-#: includes/classes/class-ns-featured-posts-admin.php:607
-#: includes/classes/class-ns-featured-posts-admin.php:730
-#: includes/classes/class-ns-featured-posts-admin.php:822
+#: includes/classes/class-ns-featured-posts-admin.php:318
+#: includes/classes/class-ns-featured-posts-admin.php:662
+#: includes/classes/class-ns-featured-posts-admin.php:785
+#: includes/classes/class-ns-featured-posts-admin.php:877
 msgid "Featured"
 msgstr ""
 
-#: includes/classes/class-ns-featured-posts-admin.php:379
+#: includes/classes/class-ns-featured-posts-admin.php:387
 msgid "Nonce verification failed."
 msgstr ""
 
-#: includes/classes/class-ns-featured-posts-admin.php:406
+#: includes/classes/class-ns-featured-posts-admin.php:414
 msgid "Invalid post."
 msgstr ""
 
-#: includes/classes/class-ns-featured-posts-admin.php:412
+#: includes/classes/class-ns-featured-posts-admin.php:420
 msgid "Post type not allowed."
 msgstr ""
 
-#: includes/classes/class-ns-featured-posts-admin.php:418
+#: includes/classes/class-ns-featured-posts-admin.php:426
 msgid "Permission denied."
 msgstr ""
 
 #. translators: %s: max posts number
-#: includes/classes/class-ns-featured-posts-admin.php:437
+#: includes/classes/class-ns-featured-posts-admin.php:445
 #, php-format
 msgid "Maximum %s posts can be set as featured."
 msgstr ""
 
-#: includes/classes/class-ns-featured-posts-admin.php:627
+#: includes/classes/class-ns-featured-posts-admin.php:682
 msgid "Check this to make featured."
 msgstr ""
 
-#: includes/classes/class-ns-featured-posts-admin.php:697
+#: includes/classes/class-ns-featured-posts-admin.php:752
 msgid "Post could not be set as featured. Maximum posts limit reached."
 msgstr ""
 
-#: includes/classes/class-ns-featured-posts-admin.php:729
+#: includes/classes/class-ns-featured-posts-admin.php:784
 msgid "Show All"
 msgstr ""
 
-#: includes/classes/class-ns-featured-posts-admin.php:731
+#: includes/classes/class-ns-featured-posts-admin.php:786
 msgid "Not Featured"
 msgstr ""
 
