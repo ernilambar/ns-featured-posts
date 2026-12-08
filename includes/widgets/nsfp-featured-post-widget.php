@@ -56,6 +56,11 @@ if ( ! class_exists( 'NSFP_Featured_Post_Widget' ) ) {
 			$post_order   = isset( $instance['post_order'] ) ? esc_attr( $instance['post_order'] ) : 'desc';
 			$show_date    = isset( $instance['show_date'] ) ? $instance['show_date'] : false;
 
+			// WP_Query expects 'rand' for random order.
+			if ( 'random' === $post_orderby ) {
+				$post_orderby = 'rand';
+			}
+
 			$nsfp_query = new WP_Query(
 				apply_filters(
 					'nsfp_featured_posts_widget_args',

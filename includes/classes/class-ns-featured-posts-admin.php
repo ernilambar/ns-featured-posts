@@ -106,7 +106,6 @@ class NS_Featured_Posts_Admin {
 
 		add_action( 'admin_init', array( $this, 'setup_custom_notice' ) );
 
-		add_action( 'wp_ajax_nopriv_nsfp_nsbl_get_posts', array( $this, 'get_posts_ajax_callback' ) );
 		add_action( 'wp_ajax_nsfp_nsbl_get_posts', array( $this, 'get_posts_ajax_callback' ) );
 	}
 
@@ -350,22 +349,6 @@ class NS_Featured_Posts_Admin {
 				'data-post_type' => get_post_type( $id ),
 			);
 
-			// Radio Mode.
-			$uno_post_types = (array) $this->options['nsfp_radio_mode'];
-
-			if ( in_array( get_post_type( $id ), $uno_post_types, true ) ) {
-				$attributes['data-uno'] = '';
-			}
-
-			// Max posts.
-			$max_posts = absint( $this->options['nsfp_max_posts'] );
-			$max_types = (array) $this->options['nsfp_max_types'];
-
-			if ( in_array( get_post_type( $id ), $max_types, true ) && ! isset( $attributes['data-uno'] ) ) {
-				$attributes['data-max_posts']  = $max_posts;
-				$attributes['data-max_status'] = '';
-			}
-
 			echo '<a ' . $this->render_attr( $attributes, false ) . '><span class="ticked dashicons dashicons-yes-alt"></span><span class="not-ticked dashicons dashicons-marker"></span></a>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 		}
 	}
@@ -388,11 +371,6 @@ class NS_Featured_Posts_Admin {
 
 			wp_send_json( $output );
 		}
-
-		$uno = isset( $_POST['uno'] ) ? rest_sanitize_boolean( sanitize_text_field( wp_unslash( $_POST['uno'] ) ) ) : false;
-
-		$max_posts  = isset( $_POST['max_posts'] ) ? absint( sanitize_text_field( wp_unslash( $_POST['max_posts'] ) ) ) : 0;
-		$max_status = isset( $_POST['max_status'] ) ? rest_sanitize_boolean( sanitize_text_field( wp_unslash( $_POST['max_status'] ) ) ) : false;
 
 		$ns_featured = isset( $_POST['ns_featured'] ) ? sanitize_text_field( wp_unslash( $_POST['ns_featured'] ) ) : null;
 
@@ -427,6 +405,10 @@ class NS_Featured_Posts_Admin {
 
 			wp_send_json( $output );
 		}
+
+		$uno        = in_array( $post_type, (array) $this->options['nsfp_radio_mode'], true );
+		$max_posts  = absint( $this->options['nsfp_max_posts'] );
+		$max_status = ! $uno && in_array( $post_type, (array) $this->options['nsfp_max_types'], true );
 
 		if ( ! empty( $post_id ) && ! empty( $post_type ) && null !== $ns_featured ) {
 			// Good.
@@ -505,17 +487,13 @@ class NS_Featured_Posts_Admin {
 			return false;
 		}
 
-		if ( ! current_user_can( 'edit_post', $post_id ) ) {
+		// The edit_post meta capability is unusable for post types registered without meta capability mapping.
+		if ( $post_type_object->map_meta_cap && ! current_user_can( 'edit_post', $post_id ) ) {
 			return false;
 		}
 
 		// Featured is an editorial decision. Require capability to edit others' posts
 		// so Authors (who can only edit their own posts) cannot toggle it.
-		// The edit_post meta capability is unusable for post types registered without meta capability mapping.
-		if ( ! $post_type_object->map_meta_cap ) {
-			return current_user_can( $post_type_object->cap->edit_posts );
-		}
-
 		return current_user_can( $post_type_object->cap->edit_others_posts );
 	}
 
@@ -532,10 +510,6 @@ class NS_Featured_Posts_Admin {
 
 		if ( ! $post_type_object ) {
 			return false;
-		}
-
-		if ( ! $post_type_object->map_meta_cap ) {
-			return current_user_can( $post_type_object->cap->edit_posts );
 		}
 
 		return current_user_can( $post_type_object->cap->edit_others_posts );
@@ -745,7 +719,9 @@ class NS_Featured_Posts_Admin {
 				// Max mode enabled.
 				$total_posts_count = $this->get_total_featured_count( $post_type );
 
-				if ( $total_posts_count < $max_posts ) {
+				$is_featured = 'yes' === get_post_meta( $post_id, '_is_ns_featured_post', true );
+
+				if ( $is_featured || $total_posts_count < $max_posts ) {
 					update_post_meta( $post_id, '_is_ns_featured_post', $target_status );
 				} else {
 					// Max limit reached.
@@ -1021,6 +997,10 @@ class NS_Featured_Posts_Admin {
 	 * @since 2.0.0
 	 */
 	public function get_posts_ajax_callback() {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( array(), 403 );
+		}
+
 		$output = array();
 
 		$posts = $this->get_blog_feed_items();

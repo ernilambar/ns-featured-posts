@@ -8,11 +8,8 @@
 
 			var $postId = $this.data( 'post_id' );
 			var $postType = $this.data( 'post_type' );
-			var $maxPosts = $this.data( 'max_posts' );
 
 			var $targetStatus = $this.hasClass( 'selected' ) ? 'no' : 'yes';
-			var $unoStatus = typeof $this.data( 'uno' ) !== 'undefined' ? 1 : 0;
-			var $maxStatus = typeof $this.data( 'max_status' ) !== 'undefined' ? 1 : 0;
 
 			$.post(
 				NSFP_OBJ.ajaxurl,
@@ -21,9 +18,6 @@
 					post_id: $postId,
 					post_type: $postType,
 					ns_featured: $targetStatus,
-					uno: $unoStatus,
-					max_posts: $maxPosts,
-					max_status: $maxStatus,
 					nonce: NSFP_OBJ.nonce,
 				},
 				function ( data, status ) {
