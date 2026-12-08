@@ -4,7 +4,7 @@ Contributors: nilambar
 Donate link: https://www.nilambar.net/2014/07/ns-featured-posts-wordpress-plugin.html
 Tags: post, custom, meta, featured, featured-post
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 4.1.0
 Requires PHP: 7.4
 License: GPLv2 or later
