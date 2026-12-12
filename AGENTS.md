@@ -52,7 +52,7 @@ composer install
 pnpm install --frozen-lockfile
 composer validate
 composer run lint
-pnpm exec prettier "**/*.{cjs,css,js,json,mjs}" --check --log-level warn
+pnpm exec prettier . --check --log-level warn
 pnpm exec flatlog validate --file readme.txt
 ```
 

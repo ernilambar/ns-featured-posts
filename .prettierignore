@@ -1,7 +1,12 @@
+*.lock
 *.min.*
+*.yaml
+*.yml
+.*/
 build
 composer.json
 deploy
 node_modules
+package-lock.json
 third-party
 vendor

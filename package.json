@@ -20,7 +20,7 @@
 	"scripts": {
 		"predeploy": "rimraf deploy vendor && pnpm run vendor",
 		"deploy": "packtor",
-		"format": "prettier \"**/*.{cjs,css,js,json,mjs}\" --write --log-level warn",
+		"format": "prettier . --write --log-level warn",
 		"pot": "composer run-script pot",
 		"vendor": "composer install --no-dev --no-scripts -o",
 		"version": "easy-replace-in-files",
