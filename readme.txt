@@ -62,103 +62,103 @@ Yes. It supports custom post types also. From the Settings page( Settings -> NS 
 
 == Changelog ==
 
-= 4.1.0 - 08 Dec 2026 =
-* Change: Featuring a post now requires the capability to edit others' posts; Authors and Contributors can no longer feature posts
-* Fix: Add permission and post validation in the AJAX handler
-* Fix: Show the featured toggle to Editors and site admins on multisite
-* Fix: Trashed posts no longer count toward the featured limit
-* Fix: Enforce the featured limit and radio mode on the server
-* Fix: Restrict the blog feed AJAX endpoint to admins
-* Fix: Featured toggle for custom post types without meta capability mapping
-* Fix: False limit error when saving an already featured post
-* Fix: Random order in the featured posts widget
+= 4.1.0 - 2026-12-08 =
+* Changed: Featuring a post requires editing others' posts; Authors and Contributors can no longer feature posts
+* Fixed: Add permission and post validation in the AJAX handler
+* Fixed: Show the featured toggle to Editors and site admins on multisite
+* Fixed: Trashed posts no longer count toward the featured limit
+* Fixed: Enforce the featured limit and radio mode on the server
+* Fixed: Restrict the blog feed AJAX endpoint to admins
+* Fixed: Featured toggle for custom post types without meta capability mapping
+* Fixed: False limit error when saving an already featured post
+* Fixed: Random order in the featured posts widget
 
-= 4.0.0 - 02 Sep 2026 =
-* Requirement: PHP 7.4
-* WP 7.1 compatibility
+= 4.0.0 - 2026-09-02 =
+* Changed: Require PHP 7.4
+* Changed: WordPress 7.1 compatibility
 
-= 3.0.1 - 10 Sep 2025 =
-* WP compatibility
+= 3.0.1 - 2025-09-10 =
+* Changed: WordPress compatibility
 
-= 3.0.0 - 30 Jul 2024 =
-* Requirement: PHP 7.2; WP 6.0
-* Major code refactoring
-* Update dependencies
+= 3.0.0 - 2024-07-30 =
+* Changed: Require PHP 7.2 and WordPress 6.0
+* Changed: Major code refactoring
+* Changed: Update dependencies
 
-= 2.0.13 - 17 May 2024 =
-* Fix PHP 8.3 notice
+= 2.0.13 - 2024-05-17 =
+* Fixed: PHP 8.3 notice
 
-= 2.0.12 - 16 May 2024 =
-* Add blueprint
+= 2.0.12 - 2024-05-16 =
+* Added: Blueprint
 
-= 2.0.11 - 15 May 2024 =
-* Fix URLs
+= 2.0.11 - 2024-05-15 =
+* Fixed: URLs
 
-= 2.0.10 - 23 May 2023 =
-* Update packages
+= 2.0.10 - 2023-05-23 =
+* Changed: Update packages
 
-= 2.0.9 - 4 Feb 2023 =
-* Fix PHP 8 notices
+= 2.0.9 - 2023-02-04 =
+* Fixed: PHP 8 notices
 
-= 2.0.8 - 17 Oct 2022 =
-* Fix PHP notice on the plugins page
+= 2.0.8 - 2022-10-17 =
+* Fixed: PHP notice on the plugins page
 
-= 2.0.7 - 11 Oct 2022 =
-* Minor bug fixes
+= 2.0.7 - 2022-10-11 =
+* Fixed: Minor bug fixes
 
-= 2.0.6 - 4 Jul 2022 =
-* Minor bug fixes
+= 2.0.6 - 2022-07-04 =
+* Fixed: Minor bug fixes
 
-= 2.0.5 - 24 Jun 2022 =
-* Minor bug fixes
+= 2.0.5 - 2022-06-24 =
+* Fixed: Minor bug fixes
 
-= 2.0.4 - 9 Jan 2022 =
-* Add order options in widget
-* Minor bug fixes
+= 2.0.4 - 2022-01-09 =
+* Added: Order options in widget
+* Fixed: Minor bug fixes
 
-= 2.0.3 - 20 Jul 2021 =
-* Compatibility with WP 5.8
-* Minor bug fixes
+= 2.0.3 - 2021-07-20 =
+* Changed: WordPress 5.8 compatibility
+* Fixed: Minor bug fixes
 
-= 2.0.2 =
-* Minor bug fixes
+= 2.0.2 - 2020-07-02 =
+* Fixed: Minor bug fixes
 
-= 2.0.1 =
-* Fix bug of cpt
+= 2.0.1 - 2020-07-01 =
+* Fixed: Bug in custom post type
 
-= 2.0.0 =
-* Major code refactoring
-* Add radio mode
-* Add max posts option
-* Minor bug fixes
+= 2.0.0 - 2020-06-21 =
+* Added: Radio mode
+* Added: Maximum posts option
+* Changed: Major code refactoring
+* Fixed: Minor bug fixes
 
-= 1.4.1 =
-* Fix links
+= 1.4.1 - 2019-02-08 =
+* Fixed: Links
 
-= 1.4.0 =
-* Fix: Allow Editor to toggle checkbox
-* Compatibility with WP 4.6
-* Fix: Minor Bug fixes
+= 1.4.0 - 2016-08-09 =
+* Changed: WordPress 4.6 compatibility
+* Fixed: Allow Editor to toggle checkbox
+* Fixed: Minor bug fixes
 
-= 1.3 =
-* Fix: Minor Bug fixes
+= 1.3 - 2016-08-09 =
+* Fixed: Minor bug fixes
 
-= 1.2 =
-* Fix: Minor Bug fixes
+= 1.2 - 2015-12-11 =
+* Fixed: Minor bug fixes
 
-= 1.1 =
-* New: Metabox added in edit screen to enable/disable featured
-* Fix: Minor Bug fixes
-* Compatibility: Compatibility check with WP 4.2
+= 1.1 - 2015-11-09 =
+* Added: Metabox in edit screen to enable/disable featured
+* Changed: Compatibility check with WordPress 4.2
+* Fixed: Minor bug fixes
 
-= 1.0.2 =
-* Bug fixes
+= 1.0.2 - 2015-11-09 =
+* Fixed: Bug fixes
 
-= 1.0.1 =
-* Add Featured Posts Widget
-* Bug fixes
+= 1.0.1 - 2015-11-09 =
+* Added: Featured Posts Widget
+* Fixed: Bug fixes
 
-= 1.0.0 =
+= 1.0.0 - 2015-11-09 =
 * Initial release
 
 == Upgrade Notice ==

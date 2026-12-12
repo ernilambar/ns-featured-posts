@@ -185,6 +185,9 @@ importers:
 
   .:
     devDependencies:
+      '@nilambar/flatlog':
+        specifier: 3.1.0
+        version: 3.1.0
       '@wordpress/prettier-config':
         specifier: ^5.3.0
         version: 5.3.0(wp-prettier@3.9.6)
@@ -220,6 +223,11 @@ packages:
 
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+
+  '@nilambar/flatlog@3.1.0':
+    resolution: {integrity: sha512-bk4vBSnMgvnXb3n/CrU18GVky1p5wFegA9Ib2jU5PJPmwsu7oQRt6VQQBWF3RLMzB5///BN0zAyiJDpfnhyHYg==}
+    engines: {node: '>=22'}
+    hasBin: true
 
   '@pkgjs/parseargs@0.11.0':
     resolution: {integrity: sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg==}
@@ -876,6 +884,11 @@ snapshots:
       wrap-ansi-cjs: wrap-ansi@7.0.0
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
+
+  '@nilambar/flatlog@3.1.0':
+    dependencies:
+      minimist: 1.2.8
+      semver: 7.8.6
 
   '@pkgjs/parseargs@0.11.0':
     optional: true
